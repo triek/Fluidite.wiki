@@ -1,5 +1,5 @@
 # 1. Menu and GUI
-Although there is a limited number of tutorials for decent GUI (since Java is ancient), it is still doable. Lots of time and researches required but we need a good looking GUI.
+* Although there is a limited number of tutorials for decent GUI (since Java is ancient), it is still doable. Lots of time and researches required but we need a good looking GUI.
 
 # 2. Character actions
 * Currently, my idea is that the character change the form and do unique action. The actions are moves to overcome obstacles. Each actions perform a note in the song. Performing the notes right will make it into a song, while progressing in the level.
@@ -9,8 +9,8 @@ Although there is a limited number of tutorials for decent GUI (since Java is an
 * The point is to make it similar to Geometry Dash in game style but with 4 controls and we can move on our own. Perform a song while overcoming obstacles.
 
 # 3. Music
-Any music without vocals, should be simple with clear notes
+* Any music without vocals, should be simple with clear notes
 
 # 4. Map creation
-A map with obstacles, should match the rhythm of the music. In fact, the map creator should be the one to find and work on the music
+* A map with obstacles, should match the rhythm of the music. In fact, the map creator should be the one to find and work on the music
 
