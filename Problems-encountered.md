@@ -1,0 +1,3 @@
+# 1. Game VFX
+This is the desired outcome: https://imgur.com/a/jyyCGQv
+I am currently stuck at making game Visual Effect (VFX) better using Java. There are no tutorials on Youtube. On the forums people discuss about VFX using other languages like C#, Godot. However, Visual effect libraries such as JHLabs requires some advanced coding and external libraries. If there aren't any options, we can spend time implementing JHLabs.
