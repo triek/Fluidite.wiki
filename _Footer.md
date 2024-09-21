@@ -1,1 +1,1 @@
-#                                      Check the pages -------------------->
+# Check the pages -------------------->
